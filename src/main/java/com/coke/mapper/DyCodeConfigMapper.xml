@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.coke.mapper.DyCodeConfigMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="BaseResultMap" type="com.coke.entity.DyCodeConfig">
+        <id column="ID" property="id"/>
+        <result column="APP_ID" property="appId"/>
+        <result column="CONFIG_TYPE" property="configType"/>
+        <result column="CODE_NAME" property="codeName"/>
+        <result column="CONFIG_KEY" property="configKey"/>
+        <result column="CONFIG_VAL" property="configVal"/>
+        <result column="CONFIG_VAL_EXT" property="configValExt"/>
+        <result column="CONFIG_VAL_EXT1" property="configValExt1"/>
+        <result column="CONFIG_VAL_EXT2" property="configValExt2"/>
+        <result column="CONFIG_VAL_EXT3" property="configValExt3"/>
+        <result column="ENABLED" property="enabled"/>
+        <result column="REMARK" property="remark"/>
+        <result column="CREATED_BY" property="createdBy"/>
+        <result column="CREATED_TIME" property="createdTime"/>
+        <result column="LAST_UPDATED_BY" property="lastUpdatedBy"/>
+        <result column="LAST_UPDATED_TIME" property="lastUpdatedTime"/>
+        <result column="DELETED" property="deleted"/>
+    </resultMap>
+
+    <!-- 通用查询结果列 -->
+    <sql id="Base_Column_List">
+        ID
+        , APP_ID, CONFIG_TYPE, CONFIG_KEY, CONFIG_VAL, CONFIG_VAL_EXT, CONFIG_VAL_EXT1, CONFIG_VAL_EXT2, CONFIG_VAL_EXT3, ENABLED, REMARK, CREATED_BY, CREATED_TIME, LAST_UPDATED_BY, LAST_UPDATED_TIME, DELETED
+    </sql>
+
+</mapper>
